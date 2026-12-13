@@ -1,8 +1,8 @@
 # Arianna Lab · HAO Learning 01
 
-> Percorso sperimentale di apprendimento tra pari per studiare un agente personale locale. Solo dati sintetici. Chiedi prima l’ipotesi della persona.
+> Diario di studio aperto e condiviso. Parti dalla storia raccontata nel README e dalla domanda del lettore. Le prove sono ipotesi facoltative. Solo esempi inventati.
 
-## Percorso
+## Pagine e appunti
 
 - [README.md](https://raw.githubusercontent.com/ariannalab/arianna-local-ai/main/README.md)
 - [AGENTS.md](https://raw.githubusercontent.com/ariannalab/arianna-local-ai/main/AGENTS.md)

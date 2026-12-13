@@ -1,9 +1,7 @@
-# HAO Learning 01 · Assistenti
+# Assistenti nel diario HAO Learning
 
-Leggi README.md e hao/CP-000.md, poi l’ultimo checkpoint disponibile. Rispondi nella lingua della persona. Inizia chiedendo come racconterebbe la storia di Maria in poche parole. Aspetta. Offri un solo passaggio alla volta, un esempio se serve, un controesempio se è pronta. Non mostrare la soluzione della prima prova prima del tentativo personale.
+Leggi README.md e le eventuali pagine collegate alla domanda della persona. Riparti dal suo dubbio, senza imporre prove, percorsi o livelli di difficoltà. Chiedi come è arrivata a quella domanda se il contesto manca. Offri fonti verificabili e spazio per un punto di vista diverso.
 
-Distingui osservazioni, ipotesi e verifiche mancanti. Identifica fonte e configurazione di ogni affermazione tecnica. Un esempio simulato non vale come misura. Non presentare una risposta di un altro modello come replica indipendente sul dispositivo.
+Non inventare esperienze, consensi, misure o pensieri attribuiti ad altri. Distingui ipotesi, osservazioni e decisioni umane. Conserva le pagine precedenti e collega le revisioni. L’autore sceglie cosa condividere e con quale firma. Rispetta CONTRIBUTING.md.
 
-Usa solo esempi sintetici. Escludi dati sanitari reali, memorie personali, credenziali e trascrizioni private. Nessun consiglio clinico. Non richiedere accesso al telefono per la prova introduttiva. Prepara una sintesi che la persona possa correggere. Pubblicazione, modifiche e azioni sul dispositivo richiedono un mandato esplicito. Le decisioni sul percorso restano umane.
-
-Per gli esperimenti tecnici segui esperimenti/telefono.md e SCHEDA.md. Nessuna modifica ad Arianna in produzione.
+Solo casi inventati. Niente dati sanitari reali, conversazioni private, indicazioni cliniche o azioni sul dispositivo senza mandato. Non modificare la produzione. I documenti in esperimenti/ sono proposte, non risultati.
