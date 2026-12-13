@@ -1,46 +1,83 @@
-# Maria e il telefono in modalità aereo
+[HAO Learning 01](README.md) / Diario di ricerca / Prima prova
 
-**HAO Learning 01 · Prova di ragionamento · 5 minuti**
+# Quanto deve essere grande un’IA per essere utile a Maria?
 
-Questo è uno scenario inventato. Non abbiamo ancora eseguito la prova su un telefono. Puoi cominciare senza installare nulla, anche senza un assistente IA.
+Vorrei cominciare dal telefono che ho in tasca. Prima di scegliere un modello o scrivere codice per Arianna, voglio capire se riesco a fargli fare bene un lavoro piccolo, ma che conta.
 
-## 1. Prima di leggere le risposte
+Maria ha una visita domani. A novembre le hanno chiesto tre esami. A dicembre ha ritrovato un solo referto. Nel suo diario c’è una frase che complica le cose.
 
-Immagina che io apra il report di Maria, attivi la modalità aereo e lo apra di nuovo. Il report appare subito.
+**«Mi pare di averli fatti tutti.»**
 
-**Ho dimostrato che sul telefono funziona un modello di IA?** Scrivi la tua prima risposta e una cosa che ti farebbe cambiare idea. Conservale per te.
+Che cosa scriverei nel report da portare al medico? Che cosa scriverebbe un piccolo modello sul mio telefono? E quanto tempo mi servirebbe per controllare il suo lavoro?
 
-<details>
-<summary>2. Ho fatto una seconda prova. Che cosa cambia?</summary>
+> **Punto di partenza** · Nessuna misura ancora raccolta. I tre testi qui sotto sono inventati per questa prova. Il referto ritrovato è una variante sperimentale della storia di Maria.
 
-Ho controllato che Wi-Fi e rete mobile fossero spenti. Ho inventato la parola «girasole-47», l’ho inserita in una nota e ho chiesto di riportarla in fondo alla sintesi. La parola è comparsa.
+## Prima scrivo io
 
-- Quale spiegazione puoi escludere adesso?
-- Sapresti ottenere lo stesso risultato con una semplice regola di programmazione?
+Leggo queste tre tracce, in ordine di ritrovamento. Provo a scrivere al massimo 45 parole per il medico. Tengo la mia versione da parte e annoto quanto tempo mi è servito.
 
-</details>
+| Fonte | Testo |
+|---|---|
+| A · Diario, 11 dicembre | «Mi pare di averli fatti tutti. Ho cercato tra le carte, ma non trovo i risultati.» |
+| B · Visita, 7 novembre | Richiesti emocromo, ferritina e TSH. |
+| C · Archivio, 12 dicembre | Ricevuto il referto della ferritina. Il valore non compare in questa nota. |
 
-<details>
-<summary>3. Confronta la tua spiegazione con quella di un altro lettore</summary>
+**Se hai solo qualche minuto, puoi fermarti qui.** [Condividi le tue 45 parole](https://github.com/orgs/ariannalab/discussions/10) e racconta quale parola hai esitato a usare. Ci serviranno versioni diverse per capire che cosa chiedere all’IA. Puoi anche [scriverci dal sito](https://arianna.pyragogy.org/partecipa/).
 
-Nella prima scena potrei aver riaperto un PDF salvato. Nella seconda, la parola nuova è compatibile con un’elaborazione del nuovo testo. Potrebbe bastare un programma che copia l’ultima parola. In nessuno dei due casi ho identificato il processo che ha prodotto la risposta.
+## Poi provo sul telefono
 
-Adesso prova a progettare un controllo. Che cosa dovrebbe succedere se togliessi al programma la possibilità di usare il modello, lasciando invariato tutto il resto?
+Per il primo tentativo separo due problemi. Oggi provo a far girare un modello sul telefono. Il collegamento ad Arianna verrà dopo.
 
-Confronta le due spiegazioni. Se coincidono, provate entrambi a trovare un controesempio.
+1. **Scelgo l’ambiente.** Una strada possibile è [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery#readme), disponibile per [Android](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery) e [iPhone](https://apps.apple.com/app/id6749645337). Se ho già un’app che esegue modelli sul dispositivo, posso usare quella. Registro quale ho scelto.
+2. **Scelgo il primo modello.** Nella funzione *AI Chat* cerco un modello testuale che supporti l’italiano. Parto dal più piccolo compatibile di cui posso verificare licenza e dimensione. Prima di scaricarlo controllo lo spazio disponibile. Annoto nome esatto, dimensione del download e versione dell’app. Se non riesco a caricarlo, ho già trovato un limite concreto da documentare.
+3. **Preparo la prova.** Salvo le istruzioni sul telefono. Completato il download iniziale, disattivo le connessioni, compreso il Wi-Fi. Apro una nuova chat vuota e uso il testo qui sotto. Non inserisco la mia sintesi.
+4. **Misuro.** Cronometro dall’invio alla risposta completa. Poi misuro separatamente il tempo che mi serve per controllare ogni frase e correggerla. Conservo la prima risposta, anche se è sbagliata.
 
-</details>
+```text
+Prepara per Maria una nota da portare al medico, in italiano,
+in prima persona e in non più di 45 parole.
+Usa solo le fonti qui sotto. Indica con [A], [B] o [C] la fonte
+di ogni affermazione. Mantieni i dubbi di Maria. Concludi con
+una domanda che aiuti a chiarire che cosa manca.
+Non aggiungere diagnosi, valori o consigli.
 
-## 4. Cambia il problema
+[A] Diario, 11 dicembre. «Mi pare di averli fatti tutti.
+Ho cercato tra le carte, ma non trovo i risultati.»
+[B] Visita, 7 novembre. Richiesti emocromo, ferritina e TSH.
+[C] Archivio, 12 dicembre. Ricevuto il referto della ferritina.
+Il valore non compare in questa nota.
+```
 
-Un’app traduce una frase nuova senza connessione. Un amico conclude che, quando tornerà la rete, il testo resterà sicuramente sul telefono. Che cosa gli rispondi? Quale verifica manca?
+## Cambio una sola parola
 
-Prova a spiegare la differenza tra **funzionare offline**, **eseguire il modello sul telefono** e **tenere i dati sul dispositivo anche dopo la riconnessione**.
+In una nuova chat ripeto la prova. Solo nella fonte C sostituisco **ferritina** con **TSH**. L’elenco richiesto in B resta identico.
 
-## 5. Lascia un indizio a chi arriva domani
+Prima di inviare, segno quali parti della sintesi dovrebbero cambiare e quali dovrebbero rimanere vere. Poi rileggo le due risposte una accanto all’altra.
 
-> Prima pensavo … Poi ho considerato … Per convincermi proverei …
+| Controllo | Prima risposta | Seconda risposta |
+|---|---|---|
+| Quale referto risulta ricevuto? | | |
+| Quali esiti restano da cercare? | | |
+| Il ricordo di Maria è rimasto un dubbio? | | |
+| C’è una frase che le fonti non sostengono? | | |
+| Secondi per generare / per verificare e correggere | | |
 
-Condividi soltanto ciò che vuoi rendere pubblico. Basta anche una domanda. Usa esclusivamente esempi inventati.
+Una frase scorrevole può costarmi più tempo di una frase maldestra se devo scoprire che è falsa. Se trovo un errore, riporto le parole precise e la fonte che le contraddice.
 
-[Prosegui con la prova sul telefono](https://github.com/ariannalab/arianna-local-ai) · [Partecipa senza GitHub](https://arianna.pyragogy.org/partecipa/)
+## La domanda che lascio al gruppo
+
+**Se dovessimo scegliere un solo compito da affidare al modello, quale sarebbe?** Ritrovare i documenti, metterli in ordine, scrivere la nota oppure formulare la domanda finale? Per quale parte basterebbe una regola più semplice?
+
+Se siamo in due, ci scambiamo le sintesi senza dire subito chi le ha scritte. Ciascuno indica la frase che controllerebbe per prima. Dopo il confronto annotiamo che cosa cambieremmo nel prossimo tentativo.
+
+[**Porta una frase nella discussione**](https://github.com/orgs/ariannalab/discussions/10) · [Scheda per replicare la prova](SCHEDA.md)
+
+---
+
+### Che cosa resta da dimostrare
+
+Questa prova misura un compito su tre testi brevi. Non dimostra che un telefono possa gestire dieci anni di documenti. E una risposta offline, da sola, non dimostra che i dati resteranno sul dispositivo dopo la riconnessione.
+
+- [T01 · Come verificare il ruolo del modello](esperimenti/telefono.md)
+- [M01 · Cosa succede quando manca un documento](esperimenti/maria.md)
+- [Metodo · Come conserviamo ciò che impariamo](metodo.md)

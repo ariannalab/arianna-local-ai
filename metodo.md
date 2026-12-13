@@ -18,7 +18,7 @@ HAO significa *Human–Agentic Orchestration*. In questo modulo sperimentiamo co
 
 Copia questo testo insieme alla prima prova. Se preferisci puoi usarlo con un’altra persona.
 
-> Sto partecipando a HAO Learning 01. Fammi una domanda alla volta. Prima chiedimi che cosa penso succeda quando apro un report senza rete. Aspetta la mia risposta. Poi aiutami a trovare una spiegazione diversa e un esperimento che possa distinguere le due. Se mi blocco, usa un esempio quotidiano. Se il passaggio è chiaro, cambia un dettaglio e chiedimi se la conclusione regge. Non anticipare la soluzione. Alla fine chiedimi che cosa ho cambiato e perché. Prepara con me tre righe da condividere, lasciando a me la decisione di pubblicarle. Usa solo dati inventati.
+> Sto partecipando a HAO Learning 01. Fammi una domanda alla volta. Prima chiedimi quale frase scriverei per il medico di Maria e su quale fonte mi baso. Aspetta la mia risposta. Poi aiutami a trovare una spiegazione diversa e un esperimento che possa distinguere le due. Se mi blocco, usa un esempio quotidiano. Se il passaggio è chiaro, cambia un dettaglio e chiedimi se la conclusione regge. Non anticipare la soluzione. Alla fine chiedimi che cosa ho cambiato e perché. Prepara con me tre righe da condividere, lasciando a me la decisione di pubblicarle. Usa solo dati inventati.
 
 ## Come capire se abbiamo imparato
 

@@ -6,17 +6,17 @@ Domani Maria ha una visita. Sul telefono ha anni di documenti e una domanda molt
 
 Vorremmo che [Arianna](https://arianna.pyragogy.org/) potesse aiutarla a ritrovare quel passaggio, mostrarle le fonti e preparare con lei un report. Tutto sul suo telefono, anche senza Internet. Maria decide che cosa tenere e con chi condividerlo.
 
-Da dove cominciamo? Spegniamo la rete. Il report si apre ancora.
+Partiamo da tre brevi appunti e un dubbio di Maria. «Mi pare di averli fatti tutti.» Nel suo archivio, però, c’è un solo referto.
 
-**È davvero l’IA che sta lavorando?**
+**Quanto deve essere grande un’IA per trattare bene un’incertezza così piccola?**
 
-[**Fai la prima prova · 5 minuti**](PRIMA-PROVA.md)  ·  [Vieni a discuterne](https://github.com/orgs/ariannalab/discussions)  ·  [Partecipa senza GitHub](https://arianna.pyragogy.org/partecipa/)
+[**Scrivi la tua sintesi e prova sul telefono**](PRIMA-PROVA.md)  ·  [Vieni a discuterne](https://github.com/orgs/ariannalab/discussions/10)  ·  [Partecipa senza GitHub](https://arianna.pyragogy.org/partecipa/)
 
 ---
 
 ## Per cominciare basta un dubbio
 
-Puoi partecipare anche senza scrivere codice. Prova a spiegare che cosa potrebbe succedere nel telefono. Se lavori con un assistente IA, chiedigli di mettere in discussione la tua spiegazione. Poi confrontala con quella di un’altra persona.
+Puoi partecipare anche senza scrivere codice. Leggi le tre fonti e prova a raccontare in 45 parole che cosa sappiamo. Quale frase controlleresti per prima se fosse stata scritta da un assistente IA?
 
 Qui studiamo due cose insieme. **Come costruire un agente personale locale per Arianna.ai** e **come imparare insieme a costruirlo**. Questo è il primo modulo sperimentale di HAO Learning, un percorso di [Pyragogy.org](https://pyragogy.org/) in Arianna Lab.
 
