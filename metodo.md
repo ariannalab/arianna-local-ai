@@ -2,7 +2,7 @@
 
 Nel primo modulo di HAO Learning esploriamo come una conoscenza costruita da una persona, anche con l’aiuto di un’IA, possa diventare utile a un’altra. HAO significa *Human–Agentic Orchestration*. Il metodo è in costruzione.
 
-La domanda che interessa a chi cura questo diario è semplice. **Quale contributo ci ha fatto vedere qualcosa che prima ci sfuggiva?**
+La domanda che interessa a chi cura questo modulo è semplice. **Quale contributo ci ha fatto vedere qualcosa che prima ci sfuggiva?**
 
 A volte lo si scopre soltanto tornando indietro. Abbiamo iniziato a studiare la riservatezza di una stampa al CUP e ci siamo ritrovati a discutere di chi debba decidere cosa entra nel report. È una connessione che vale la pena conservare, anche se non sappiamo ancora come tradurla nel software.
 
@@ -14,6 +14,6 @@ Quando dal confronto emerge un’idea nuova, annotiamo da quali osservazioni è 
 
 Un checkpoint è una breve nota redazionale quando cambia qualcosa di importante. Chi arriva dopo dovrebbe riuscire a ricostruire che cosa pensavamo, perché abbiamo rivisto l’idea e che cosa rimane aperto. Possiamo chiedergli dove si è perso e migliorare quel passaggio.
 
-Non chiediamo a chi partecipa di seguire una sequenza prestabilita. Non ricaviamo punteggi o profili personali dai commenti. Il diario documenta l’evoluzione delle idee. L’efficacia del metodo resta da studiare.
+Non chiediamo a chi partecipa di seguire una sequenza prestabilita. Non ricaviamo punteggi o profili personali dai commenti. Le sintesi pubbliche documentano l’evoluzione delle idee. L’efficacia del metodo resta da studiare.
 
-[Prima revisione](hao/CP-000.md) · [Torna al diario](README.md)
+[Prima revisione](hao/CP-000.md) · [Torna al modulo](README.md)

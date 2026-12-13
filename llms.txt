@@ -1,6 +1,6 @@
 # Arianna Lab · HAO Learning 01
 
-> Diario di studio aperto e condiviso. Parti dalla storia raccontata nel README e dalla domanda del lettore. Le prove sono ipotesi facoltative. Solo esempi inventati.
+> Modulo pubblico 01. Quanta IA serve per preparare una visita sul telefono senza inviare i documenti a un server? Domanda aperta. Segui il dubbio della persona. Solo esempi inventati e sintesi approvate. Il diario dei membri resta privato.
 
 ## Pagine e appunti
 
@@ -13,3 +13,4 @@
 - [SCHEDA.md](https://raw.githubusercontent.com/ariannalab/arianna-local-ai/main/SCHEDA.md)
 - [hao/CP-000.md](https://raw.githubusercontent.com/ariannalab/arianna-local-ai/main/hao/CP-000.md)
 - [CONTRIBUTING.md](https://raw.githubusercontent.com/ariannalab/arianna-local-ai/main/CONTRIBUTING.md)
+- [hao/CP-001.md](https://raw.githubusercontent.com/ariannalab/arianna-local-ai/main/hao/CP-001.md)

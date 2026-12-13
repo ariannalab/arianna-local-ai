@@ -1,14 +1,12 @@
-# Una pagina a più voci
+# Contribuire al primo modulo
 
-Puoi partire da una frase del [diario](README.md) e rispondere nella [discussione](https://github.com/orgs/ariannalab/discussions/10). Se preferisci, usa [Partecipa](https://arianna.pyragogy.org/partecipa/). Non serve conoscere GitHub, avere uno smartphone recente o usare un assistente IA.
+Quale passaggio del [caso di Maria](README.md) ti ha lasciato un dubbio? Puoi raccontarlo nella [discussione pubblica](https://github.com/orgs/ariannalab/discussions/10) o scriverci da [Partecipa](https://arianna.pyragogy.org/partecipa/). Basta una domanda. Usa solo esempi inventati.
 
-Puoi anche proporre una pagina autonoma in `diario/AAAA-MM-GG-titolo.md`. Scegli tu il titolo e la lunghezza. Racconta in prima persona dove ti sei fermato. Una domanda irrisolta è già una buona ragione per scrivere.
+## Dal confronto alla pubblicazione
 
-## Quando una voce entra nel diario
+Questa repository, i suoi rami e le sue conversazioni sono pubblici. Tieni fuori dal progetto pubblico i taccuini, le chat e le pagine del diario riservato ai membri. Non inviare dati sanitari reali.
 
-Un commento può restare una conversazione. Se vuoi che diventi una pagina, indicalo. Prima di attribuire a qualcuno una rielaborazione, concordiamo testo e firma con chi ha contribuito. Non trasferiamo qui chat private, referti o dati personali. Usiamo soltanto esempi inventati.
-
-Chi cura il diario aggiunge al README il collegamento alla nuova pagina con data, titolo e domanda di partenza. Mantiene leggibili le voci precedenti, anche quando si contraddicono. Se un contributo cambia la direzione del lavoro, colleghiamo il passaggio che ci ha convinti e quello che resta controverso.
+Una conversazione può restare tale. Se ne nasce una proposta utile, chi la cura prepara una sintesi, concorda il testo e la firma con gli autori e collega la domanda di partenza. Se due letture restano in conflitto, diamo spazio a entrambe. Per ogni prova pubblicata includiamo il materiale inventato, i passaggi per ripeterla, il risultato e i limiti, anche se il tentativo è fallito.
 
 Quando racconti una prova, indica cosa hai effettivamente visto e cosa hai soltanto ipotizzato. Puoi usare la [scheda facoltativa](SCHEDA.md). Se hai lavorato con un’IA, è utile sapere quale idea ti ha suggerito e come l’hai controllata.
 

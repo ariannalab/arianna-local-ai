@@ -1,6 +1,6 @@
 # Appunti per prove possibili
 
-Queste idee sono nate prima del [diario](README.md). Non abbiamo ancora deciso quale, se qualcuna, sarà utile. Nessun risultato è stato raccolto.
+Queste proposte riguardano due aspetti della [domanda iniziale](README.md). Puoi modificarle o suggerire una strada diversa. Non abbiamo ancora raccolto risultati.
 
 - [Confrontare la stessa sintesi prima e dopo l’arrivo di un documento](esperimenti/maria.md)
 - [Distinguere l’apertura di un file dall’esecuzione di un modello](esperimenti/telefono.md)

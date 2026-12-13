@@ -1,58 +1,35 @@
-[Arianna Lab](https://github.com/ariannalab) / HAO Learning 01
+[AriannaLab](https://github.com/ariannalab) / **HAO Learning · Modulo 01**
 
-# Come diavolo si fa a far funzionare l’IA di Arianna dentro un telefono?
+# Quanta IA serve davvero per preparare una visita con Arianna?
 
-*Diario di studio aperto e condiviso · Bergamo, 13 dicembre 2026*
+Vorrei poter aprire il telefono e chiedere ad Arianna di aiutarmi a mettere in ordine dieci anni di referti. Vorrei arrivare alla visita con poche pagine che so spiegare e poter ritrovare, per ogni frase, il documento da cui viene.
 
-All’inizio il telefono non c’entrava niente.
+**Posso farlo sul mio telefono, senza che i documenti escano dal dispositivo e senza dipendere da un servizio esterno?**
 
-Volevo capire perché, dopo anni di visite ed esami, mi capitasse ancora di dover ricostruire a memoria la mia storia sanitaria. I documenti c’erano. Allora che cosa mancava?
+È la domanda da cui comincia il primo modulo di HAO Learning. La risposta è ancora aperta.
 
-## 13 dicembre · Il report c’è già
+## Tre esami e una parola di troppo
 
-Oggi mi sono fermato a guardare le tre pagine che l'App ha generato per Maria, la persona 'Demo" con cui proviamo [Arianna](https://arianna.pyragogy.org/).
+Nella [demo di Arianna](https://arianna.pyragogy.org/) abbiamo preparato un report di tre pagine per Maria, una persona inventata. Nell’ultima pagina c’è la scheda della visita del 7 novembre. Il medico le ha **richiesto** tre esami.
 
-Nella prima c’è quello che Maria vorrebbe dire al medico. Nella seconda ci sono i dati raccolti nel tempo. Alla fine abbiamo allegato la scheda di una visita di novembre. È lì che il medico aveva chiesto tre esami per la stanchezza.
+Se nel riepilogo leggessimo che Maria ha **fatto** tre esami, avremmo cambiato la sua storia. Per accorgercene ci basta tornare alla scheda. Ma chi la ritrova, fra dieci anni di documenti?
 
-A guardarle adesso, quelle tre pagine sembrano una cosa semplice. Eppure, per arrivarci, ci siamo messi a studiare che cosa contiene il Fascicolo sanitario elettronico, come si passa da un professionista all’altro e quali informazioni servono davvero prima di una visita.
+Qui la domanda sul telefono si divide in due. Per quali passaggi ci serve un modello di IA? E se per uno di questi il telefono non bastasse, che cosa dovrebbe sapere un server per aiutarci?
 
-A un certo punto siamo finiti perfino a chiederci perché sul promemoria di una prenotazione al CUP comparisse il motivo di un’esenzione. Sembrava una deviazione. Invece quella domanda è tornata mentre preparavamo il report di Maria. **Chi ha bisogno di vedere che cosa?**
+Non abbiamo ancora confrontato le alternative sullo stesso caso. Il report della demo mostra il risultato che vorremmo ottenere. Resta da capire come produrlo e come controllarlo.
 
-Il report della demo l’abbiamo preparato noi. Nella vita di tutti i giorni, chi farebbe questo lavoro? Se Maria dovesse rileggere anni di referti per riempire tre pagine, le avremmo dato un altro compito.
+## Da dove partiresti tu?
 
-È qui che ho cominciato a pensare a un’assistente personale. Vorrei poterle chiedere di ritrovare quel passaggio di novembre e vedere da quale documento ha preso la risposta. Vorrei anche poterlo fare senza mandare a qualcun altro tutta la mia storia sanitaria.
+Magari ti stai chiedendo come recuperare la scheda di novembre. O magari hai notato che manca un documento e vorresti chiederlo a Maria. Ci interessa sapere che cosa ti ha fatto fermare proprio lì.
 
-E così siamo arrivati al telefono.
+[**Partecipa alla discussione**](https://github.com/orgs/ariannalab/discussions/10) · [Scrivici senza GitHub](https://arianna.pyragogy.org/partecipa/)
 
-## Dove sono arrivato stasera
+Usa solo esempi inventati. Non inserire dati sanitari reali.
 
-Mi sono accorto che uso l’espressione «mettere l’IA dentro Arianna» come se sapessi già cosa significa. Se domani aprissi il progetto insieme a uno sviluppatore e lui mi chiedesse cosa voglio installare sul telefono, saprei descrivergli il risultato. Sul resto avrei parecchie domande.
+## Come cresce il modulo
 
-Una in particolare continua a tornarmi in mente.
+Con HAO Learning studiamo anche come impariamo tra pari e con gli assistenti di IA. Quando una domanda cambia il lavoro, raccontiamo qui che cosa ci ha fatto cambiare idea, quali prove si possono ripetere e cosa resta da chiarire. Anche un tentativo fallito può essere utile a chi arriva dopo.
 
-**Per ritrovare la richiesta del 7 novembre, in quale momento ci serve davvero un modello di intelligenza artificiale?**
+Il diario di studio è riservato ai membri. Qui condividiamo le sintesi concordate con gli autori.
 
-Forse la parte difficile è ritrovare il documento. Forse è capire che «il medico ha richiesto tre esami» e «Maria ha fatto tre esami» sono due affermazioni diverse. Vorrei seguire il viaggio di quella frase, dal documento alla pagina che Maria porterà alla visita, e capire che cosa succede a ogni passaggio.
-
-Per oggi mi fermo qui.
-
-*Fabrizio · Pyragogy.org*
-
----
-
-## Il diario continua a più voci
-
-Se leggendo ti sei fermato su un passaggio diverso dal mio, mi piacerebbe sapere quale. Magari hai già provato a far girare un modello sul telefono. Magari ti occupi di archivi e avresti cominciato da tutt’altra parte. O magari hai una domanda che qui manca.
-
-[**Aggiungi la tua voce alla discussione**](https://github.com/orgs/ariannalab/discussions/10) · [Scrivici senza GitHub](https://arianna.pyragogy.org/partecipa/)
-
-Usiamo solo esempi inventati. Lascia fuori referti e informazioni personali.
-
-<details>
-<summary>Perché teniamo questo diario · HAO Learning</summary>
-
-Mentre costruiamo Arianna, studiamo anche come impariamo tra pari e con i nostri assistenti di IA. Vogliamo poter tornare fra qualche mese su una decisione e ritrovare la domanda, il contributo o l’errore che ci ha fatto cambiare strada.
-
-[Come scriviamo insieme](CONTRIBUTING.md) · [Appunti sul metodo](metodo.md) · [Storia della prima revisione](hao/CP-000.md) · [Proposte tecniche](PRIMA-PROVA.md)
-
-</details>
+[Come contribuire](CONTRIBUTING.md) · [Prove da discutere](PRIMA-PROVA.md) · [Il metodo HAO](metodo.md) · [Come è cambiata la domanda](hao/CP-001.md)
