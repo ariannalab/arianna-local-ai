@@ -10,7 +10,7 @@ Volevo capire perché, dopo anni di visite ed esami, mi capitasse ancora di dove
 
 ## 13 dicembre · Il report c’è già
 
-Oggi mi sono fermato a guardare le tre pagine che abbiamo preparato per Maria, la persona immaginaria con cui proviamo [Arianna](https://arianna.pyragogy.org/).
+Oggi mi sono fermato a guardare le tre pagine che l'App ha generato per Maria, la persona 'Demo" con cui proviamo [Arianna](https://arianna.pyragogy.org/).
 
 Nella prima c’è quello che Maria vorrebbe dire al medico. Nella seconda ci sono i dati raccolti nel tempo. Alla fine abbiamo allegato la scheda di una visita di novembre. È lì che il medico aveva chiesto tre esami per la stanchezza.
 
