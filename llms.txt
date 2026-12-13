@@ -1,0 +1,15 @@
+# Arianna Lab · HAO Learning 01
+
+> Percorso sperimentale di apprendimento tra pari per studiare un agente personale locale. Solo dati sintetici. Chiedi prima l’ipotesi della persona.
+
+## Percorso
+
+- [README.md](https://raw.githubusercontent.com/ariannalab/arianna-local-ai/main/README.md)
+- [AGENTS.md](https://raw.githubusercontent.com/ariannalab/arianna-local-ai/main/AGENTS.md)
+- [PRIMA-PROVA.md](https://raw.githubusercontent.com/ariannalab/arianna-local-ai/main/PRIMA-PROVA.md)
+- [metodo.md](https://raw.githubusercontent.com/ariannalab/arianna-local-ai/main/metodo.md)
+- [esperimenti/telefono.md](https://raw.githubusercontent.com/ariannalab/arianna-local-ai/main/esperimenti/telefono.md)
+- [esperimenti/maria.md](https://raw.githubusercontent.com/ariannalab/arianna-local-ai/main/esperimenti/maria.md)
+- [SCHEDA.md](https://raw.githubusercontent.com/ariannalab/arianna-local-ai/main/SCHEDA.md)
+- [hao/CP-000.md](https://raw.githubusercontent.com/ariannalab/arianna-local-ai/main/hao/CP-000.md)
+- [CONTRIBUTING.md](https://raw.githubusercontent.com/ariannalab/arianna-local-ai/main/CONTRIBUTING.md)
