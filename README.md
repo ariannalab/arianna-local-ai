@@ -33,3 +33,9 @@ Con HAO Learning studiamo anche come impariamo tra pari e con gli assistenti di 
 Il diario di studio è riservato ai membri. Qui condividiamo le sintesi concordate con gli autori.
 
 [Come contribuire](CONTRIBUTING.md) · [Prove da discutere](PRIMA-PROVA.md) · [Il metodo HAO](metodo.md) · [Come è cambiata la domanda](hao/CP-001.md)
+
+### Come condividiamo il lavoro
+
+Le domande e le prove riproducibili sono pubbliche. Il diario di studio resta riservato. Se una prova cambia il progetto, ne documentiamo la fonte, la data e i limiti, anche quando il risultato è negativo.
+
+[Regole di collaborazione](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md)
