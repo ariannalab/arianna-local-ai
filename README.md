@@ -2,6 +2,8 @@
 
 # Quanta IA serve davvero per preparare una visita con Arianna?
 
+[![Apri la demo](.assets/badges/esplora.svg)](https://arianna.pyragogy.org/) [![Di’ la tua](.assets/badges/partecipa.svg)](https://github.com/orgs/ariannalab/discussions/10)
+
 Nel report di Maria il medico ha **richiesto** tre esami. Scrivere che Maria li ha **fatti** cambierebbe la sua storia.
 
 Nella [demo](https://arianna.pyragogy.org/) basta aprire la scheda del 7 novembre, nell’ultima pagina. Ma come la ritroveremmo fra dieci anni di documenti?
@@ -10,9 +12,7 @@ Stiamo studiando quali passaggi richiedano un modello di IA e quali possano svol
 
 ## Da dove partiresti tu?
 
-Magari ti stai chiedendo come recuperare la scheda di novembre. O magari hai notato che manca un documento e vorresti chiederlo a Maria. Ci interessa sapere che cosa ti ha fatto fermare proprio lì.
-
-[**Partecipa alla discussione**](https://github.com/orgs/ariannalab/discussions/10) · [Scrivici senza GitHub](https://arianna.pyragogy.org/partecipa/)
+Se potessi fare una sola domanda a Maria, quale sarebbe? [Scrivila nella discussione](https://github.com/orgs/ariannalab/discussions/10) o [dal sito](https://arianna.pyragogy.org/partecipa/).
 
 Usa solo esempi inventati. Non inserire dati sanitari reali.
 
